@@ -1,23 +1,28 @@
-print("================================")
-print("       WELCOME TO POWERWISE")
-print("================================")
 
-print("Smart Energy Monitoring System")
-print("Monitor. Analyze. Save Energy.")
+print("==============================")
+print("       WELCOME TO POWERWISE")
+print("==============================")
+
+print("Electricity Consumption Analysis")
+
 while True:
     try:
-        used_units= int(input('Enter units used ?'))
-        cost_per_unit=int(input('Enter cost/unit ?'))
-        if cost_per_unit < 0 or used_units < 0:
-            print('values cannot be negative ')
+        used_units = int(input("Enter electricity units: "))
+        cost_per_unit = float(input("Enter cost per unit: "))
+
+        if used_units <= 0 or cost_per_unit <= 0:
+            print("Values must be greater than zero. Try again.")
             continue
-        bill = used_units*cost_per_unit
-        print(f'units used : {used_units}')
-        print(f'cost/unit  : {cost_per_unit}')
-        print('--------------------------------------')
-        print(f'yous estimated bill is ₹{bill:.2f}')
-        print('======================================')
-        print('Thanks for using POWERWISE')
+
+        bill = used_units * cost_per_unit
+
+        print("\n--------- BILL DETAILS ---------")
+        print(f"Units consumed : {used_units}")
+        print(f"Cost per unit  : ₹{cost_per_unit:.2f}")
+        print(f"Total bill     : ₹{bill:.2f}")
+        print("--------------------------------")
+
+        print("Thank you for using POWERWISE!")
         break
 
     except ValueError:
