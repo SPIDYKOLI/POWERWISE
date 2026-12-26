@@ -1,0 +1,17 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# Raw and large datasets
+household_power_consumption.txt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Editor files
+.vscode/
